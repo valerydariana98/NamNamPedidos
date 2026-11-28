@@ -1,0 +1,46 @@
+<title>Ñam Ñam</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<div class="shell">
+  <aside class="panel" id="panel" aria-label="Controles del prototipo">
+    <div class="panel-head">
+      <div class="brand"><span class="logo" aria-hidden="true">ÑÑ</span><div><strong>Ñam Ñam</strong><small>Prototipo de alta fidelidad · v3</small></div></div>
+      <button class="panel-close" data-a="closePanel" aria-label="Cerrar panel">✕</button>
+    </div>
+    <div class="panel-sec">
+      <p class="panel-label">Ver como</p>
+      <div class="seg" role="group" aria-label="Rol">
+        <button data-a="demoRole" data-r="c">Cliente</button>
+        <button data-a="demoRole" data-r="v">Vendedor</button>
+      </div>
+    </div>
+    <div class="panel-sec">
+      <p class="panel-label">Simular</p>
+      <label class="sim"><input type="checkbox" id="simOffline"> Sin conexión a internet</label>
+      <label class="sim"><input type="checkbox" id="simNew"> Vendedor nuevo (sin productos ni pedidos)</label>
+      <label class="sim"><input type="checkbox" id="simMorning"> Simular que son las 10:00 (para pedir para hoy de noche)</label>
+      <button class="panel-btn" data-a="resetAll">Reiniciar datos de ejemplo</button>
+    </div>
+    <div class="panel-sec grow">
+      <p class="panel-label">Pantallas</p>
+      <nav id="screenList" class="screen-list"></nav>
+    </div>
+    <p class="panel-foot">Los datos son de ejemplo. Saltar a una pantalla desde esta lista no borra lo que hiciste.</p>
+  </aside>
+  <main class="stage">
+    <button class="panel-open" data-a="openPanel" aria-label="Abrir controles del prototipo">☰ Pantallas</button>
+    <div class="phone" id="phone">
+      <div class="statusbar" aria-hidden="true"><span id="clock">18:10</span><span class="sb-icons">▂▄▆ ᯤ ▭</span></div>
+      <div class="offline" id="offline" role="status" hidden>Sin conexión. Revisa tu wifi o datos móviles.</div>
+      <div class="vp" id="vp"></div>
+      <div class="sheet-layer" id="sheetLayer" hidden><div class="scrim" data-a="closeSheet"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+      <div class="toasts" id="toasts" aria-live="polite"></div>
+    </div>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>

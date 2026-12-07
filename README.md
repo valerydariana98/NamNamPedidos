@@ -36,3 +36,8 @@ Para ir directo a una pantalla, agrega su código al final del enlace, por ejemp
 ## Reglas al elegir fecha
 
 Un día no se puede elegir si ya pasó, si no cumple la anticipación de algún producto por encargo, si el negocio está cerrado, si ya no quedan horas ese día o si no queda stock de algún producto listo. Al tocar un día bloqueado se explica el motivo.
+
+## Ramas
+
+- `main`: versión actual del prototipo.
+- `prototipo-primera-version`: primera versión del prototipo, guardada como referencia.
